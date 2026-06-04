@@ -1,0 +1,8 @@
+name: My ArkTS Project
+description: Template for ArkTS project rules
+version: 1.0.0
+rules:
+  - arkts-no-console
+  - arkts-no-any-type
+  - arkts-line-length
+  - arkts-deprecated-api

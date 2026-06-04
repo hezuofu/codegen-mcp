@@ -1,0 +1,39 @@
+- arkts-no-console
+  name: No Console Statements
+  description: Disallow console.log and console.info in production code
+  severity: warning
+  category: best-practices
+  pattern: console\.(log|info|debug|warn)
+  message: Console statements should be removed in production code
+  fix: 
+  enabled: true
+
+- arkts-no-any-type
+  name: No Any Type
+  description: Avoid using 'any' type
+  severity: warning
+  category: type-safety
+  pattern: :\s*any\s*
+  message: Avoid using 'any' type, use specific types instead
+  fix: 
+  enabled: true
+
+- arkts-line-length
+  name: Line Length
+  description: Lines should not exceed 120 characters
+  severity: info
+  category: style
+  pattern: ^.{121,}$
+  message: Line exceeds 120 characters
+  fix: 
+  enabled: true
+
+- arkts-deprecated-api
+  name: Deprecated API
+  description: Use of deprecated APIs
+  severity: warning
+  category: api
+  pattern: TextInputType|FlexDirection
+  message: Using deprecated API, check documentation for replacement
+  fix: 
+  enabled: true
